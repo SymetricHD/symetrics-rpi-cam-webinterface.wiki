@@ -1,0 +1,39 @@
+***Welcome to this wiki page!***
+___1. Initialsation of the camera module___
+Connect your cam to the CSI-rifle.
+Just klick on the Terminal-Icon on your Raspbian desktop.
+By entering 
+
++++sudo raspi-config+++
+
+you'll be able to configure your RasPi.
+Navigate to ___extended options___ -> ___enable camera___ and set the parameter to true.
+
+Navigate to ___exit___ and reboot your RasPi by using following command:
+
+
++++sudo reboot+++
+
+
+___2. Installation of the software___
+
+Please make sure that GitHubs repository cloner is installed on your device.
+If this isn't the case, use:
+
+
++++sudo apt-get update+++
++++sudo apt-get install git+++
+
+
+Now you have to select a folder where the installation wizard will be saved. Switch into it by using following command:
+
+
++++cd [NAME_OF_YOUR_DIR]+++
+
+
+Now the installation wizard can be downloaded:
+
+
++++git clone symetrics-rpi-cam-webinterface+++
+
+
